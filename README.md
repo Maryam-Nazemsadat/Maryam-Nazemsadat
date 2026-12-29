@@ -6,6 +6,7 @@
 
 📍 Shiraz, Iran &nbsp;|&nbsp; 🎓 Shiraz University
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Seyedeh%20Maryam%20Nazemsadat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seyedeh-maryam-nazemsadat-1b949042a)
 [![Email](https://img.shields.io/badge/Email-maryamnazemsadat83%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maryamnazemsadat83@gmail.com)
 
 </div>
@@ -40,4 +41,5 @@
 
 ### 📫 Get in Touch
 
+- **LinkedIn:** [Seyedeh Maryam Nazemsadat](https://www.linkedin.com/in/seyedeh-maryam-nazemsadat-1b949042a)
 - **Email:** [maryamnazemsadat83@gmail.com](mailto:maryamnazemsadat83@gmail.com)
